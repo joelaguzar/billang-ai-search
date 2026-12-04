@@ -1,0 +1,65 @@
+{
+  "data_origin": "synthetic",
+  "target_source": "ds_budget",
+  "target_kwh_reduction_per_day": "1.467130",
+  "rate_php_per_kwh": "15.0615",
+  "rate_basis": "published_benchmark",
+  "rate_reference": "meralco_200kwh_non_lifeline",
+  "algorithm": "astar",
+  "substitution": {
+    "ac_id": "ac",
+    "fan_id": "fan"
+  },
+  "appliances": [
+    {
+      "id": "ac",
+      "name": "Window AC",
+      "watts": 900,
+      "current_minutes": 240,
+      "min_minutes": 120,
+      "max_minutes": 240,
+      "step_minutes": 60,
+      "inconvenience_weight": 5
+    },
+    {
+      "id": "fan",
+      "name": "Stand fan",
+      "watts": 60,
+      "current_minutes": 240,
+      "min_minutes": 180,
+      "max_minutes": 360,
+      "step_minutes": 60,
+      "inconvenience_weight": 3
+    },
+    {
+      "id": "pc",
+      "name": "Desktop setup",
+      "watts": 180,
+      "current_minutes": 240,
+      "min_minutes": 120,
+      "max_minutes": 240,
+      "step_minutes": 60,
+      "inconvenience_weight": 2
+    },
+    {
+      "id": "tv",
+      "name": "TV or console",
+      "watts": 150,
+      "current_minutes": 180,
+      "min_minutes": 60,
+      "max_minutes": 180,
+      "step_minutes": 60,
+      "inconvenience_weight": 3
+    },
+    {
+      "id": "fridge",
+      "name": "Mini refrigerator",
+      "watts": 60,
+      "current_minutes": 1440,
+      "min_minutes": 1440,
+      "max_minutes": 1440,
+      "step_minutes": 60,
+      "inconvenience_weight": 1
+    }
+  ]
+}

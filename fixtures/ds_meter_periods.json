@@ -1,0 +1,26 @@
+{
+  "data_origin": "synthetic",
+  "budget_30d_php": "2500.00",
+  "periods": [
+    {
+      "period_id": "period-1",
+      "start_date": "2026-08-29",
+      "end_date": "2026-09-28",
+      "start_reading_kwh": "1410.00",
+      "end_reading_kwh": "1605.00",
+      "rate_php_per_kwh": "14.7424",
+      "rate_basis": "published_benchmark",
+      "rate_reference": "meralco_200kwh_non_lifeline"
+    },
+    {
+      "period_id": "period-2",
+      "start_date": "2026-09-28",
+      "end_date": "2026-10-31",
+      "start_reading_kwh": "1605.00",
+      "end_reading_kwh": "1836.00",
+      "rate_php_per_kwh": "15.0615",
+      "rate_basis": "published_benchmark",
+      "rate_reference": "meralco_200kwh_non_lifeline"
+    }
+  ]
+}
