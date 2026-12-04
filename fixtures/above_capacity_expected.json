@@ -1,0 +1,10 @@
+{
+  "status": "no_solution",
+  "data_origin": "synthetic",
+  "algorithm": "astar",
+  "target_kwh_reduction_per_day": "2.340001",
+  "target_watt_minutes_per_day": 140401,
+  "max_achievable_kwh_reduction_per_day": "2.340000",
+  "max_achievable_watt_minutes_per_day": 140400,
+  "reason": "target_exceeds_exact_capacity"
+}

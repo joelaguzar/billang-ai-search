@@ -1,0 +1,37 @@
+{
+  "data_origin": "synthetic",
+  "latest_period": {
+    "period_id": "period-2",
+    "billing_days": 33,
+    "total_kwh": "231.00",
+    "kwh_per_day": "7.0000",
+    "normalized_30d_kwh": "210.00",
+    "estimated_cycle_cost_php": "3479.21",
+    "estimated_30d_cost_php": "3162.92",
+    "rate_php_per_kwh": "15.0615",
+    "rate_basis": "published_benchmark",
+    "rate_reference": "meralco_200kwh_non_lifeline"
+  },
+  "comparison": {
+    "previous_period_id": "period-1",
+    "previous_billing_days": 30,
+    "gap_days": 0,
+    "raw_kwh_change": "36.00",
+    "raw_kwh_pct_change": "18.46",
+    "kwh_per_day_change": "0.5000",
+    "kwh_per_day_pct_change": "7.69",
+    "cost_comparison_status": "available",
+    "cost_effects": {
+      "usage_effect_30d_php": "223.53",
+      "rate_effect_30d_php": "64.62",
+      "total_30d_change_php": "288.15",
+      "cycle_length_adjustment_php": "316.29",
+      "total_cycle_cost_change_php": "604.44"
+    }
+  },
+  "budget": {
+    "budget_30d_php": "2500.00",
+    "over_budget": true,
+    "target_kwh_reduction_per_day": "1.467130"
+  }
+}
