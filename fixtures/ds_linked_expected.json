@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "data_origin": "synthetic",
+  "algorithm": "astar",
+  "target_kwh_reduction_per_day": "1.467130",
+  "target_watt_minutes_per_day": 88028,
+  "achieved_kwh_reduction_per_day": "1.680000",
+  "achieved_watt_minutes_per_day": 100800,
+  "est_30d_peso_saved": "759.10",
+  "total_inconvenience_cost": 10,
+  "adjustments": [
+    {
+      "appliance_id": "ac",
+      "change_minutes_per_day": -120
+    },
+    {
+      "appliance_id": "fan",
+      "change_minutes_per_day": 120
+    }
+  ]
+}
