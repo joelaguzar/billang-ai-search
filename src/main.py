@@ -1,6 +1,8 @@
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
+from os import getenv
 
 from .models import PlanFailure, PlanRequest, PlanResponse, PlanSuccess
 from .problem import RoomProblem, estimated_peso_savings, kwh_string
@@ -8,6 +10,15 @@ from .search import solve
 
 app = FastAPI(title="BILLANG Tipid-Kuryente AI API", version="1.0.0")
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        getenv("BILLANG_APP_LH","http://localhost:8080"),
+        getenv("BILLANG_APP_URI","http://127.0.0.1:8080"),
+    ],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization"],
+)
 
 @app.exception_handler(RequestValidationError)
 async def validation_error(_: Request, error: RequestValidationError):
